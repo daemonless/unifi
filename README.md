@@ -19,13 +19,8 @@ Ubiquiti UniFi Network Application for managing UniFi access points, switches, a
 | **Source** | [https://ui.com/](https://ui.com/) |
 | **Website** | [https://ui.com/](https://ui.com/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-| `pkg` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -137,6 +132,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **UniFi Network** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install unifi
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -186,6 +189,12 @@ Save as `bastille-compose.yml`, then run `bastille up`.
 | `6789` | TCP | Mobile throughput test |
 | `3478` | UDP | STUN (UDP) |
 | `10001` | UDP | Device discovery (UDP) |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+| `pkg` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
