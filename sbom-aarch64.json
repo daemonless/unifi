@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-10T12:28:10Z",
+  "generated": "2026-12-15T20:19:09Z",
   "image": "unifi",
   "tags": {
     "latest-aarch64": {
       "app_version": "10.6.109",
       "arch": "aarch64",
-      "generated": "2026-12-10T12:24:40Z",
+      "generated": "2026-12-15T20:15:27Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1412,7 +1412,7 @@
     "pkg-latest-aarch64": {
       "app_version": "10.6.109_1",
       "arch": "aarch64",
-      "generated": "2026-12-10T12:24:45Z",
+      "generated": "2026-12-15T20:15:32Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
