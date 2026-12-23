@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-15T15:36:44Z",
+  "generated": "2026-12-23T14:00:53Z",
   "image": "unifi",
   "tags": {
     "latest-amd64": {
-      "app_version": "10.6.109",
+      "app_version": "10.6.111",
       "arch": "amd64",
-      "generated": "2026-12-10T09:31:14Z",
+      "generated": "2026-12-23T13:59:52Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -266,7 +266,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -392,7 +392,7 @@
               "APACHE20"
             ],
             "name": "lerc",
-            "version": "4.3.0"
+            "version": "4.3.1"
           },
           {
             "licenses": [
@@ -406,7 +406,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -473,7 +473,7 @@
               "SSPLv1"
             ],
             "name": "mongodb70",
-            "version": "7.0.48_1"
+            "version": "7.0.48_2"
           },
           {
             "licenses": [
@@ -501,7 +501,7 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49_1"
+            "version": "10.50"
           },
           {
             "licenses": [
@@ -530,7 +530,7 @@
               "APACHE20"
             ],
             "name": "py312-packaging",
-            "version": "26.3"
+            "version": "26.4"
           },
           {
             "licenses": [
@@ -565,7 +565,7 @@
               "BSD-3-Clause"
             ],
             "name": "snowballstemmer",
-            "version": "3.2.0"
+            "version": "3.2.1"
           },
           {
             "licenses": [
@@ -587,7 +587,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.6.0"
+            "version": "1.6.0_1"
           }
         ],
         "go": [],
@@ -1389,7 +1389,7 @@
           {
             "name": "packaging",
             "purl": "",
-            "version": "26.3"
+            "version": "26.4"
           }
         ],
         "ruby": [],
