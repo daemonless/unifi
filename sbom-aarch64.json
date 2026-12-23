@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-15T20:19:09Z",
+  "generated": "2026-12-23T13:53:31Z",
   "image": "unifi",
   "tags": {
     "latest-aarch64": {
-      "app_version": "10.6.109",
+      "app_version": "10.6.111",
       "arch": "aarch64",
-      "generated": "2026-12-15T20:15:27Z",
+      "generated": "2026-12-23T13:50:03Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -259,14 +259,14 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -392,7 +392,7 @@
               "APACHE20"
             ],
             "name": "lerc",
-            "version": "4.3.0"
+            "version": "4.3.1"
           },
           {
             "licenses": [
@@ -458,7 +458,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2_1"
+            "version": "1.5"
           },
           {
             "licenses": [
@@ -530,7 +530,7 @@
               "APACHE20"
             ],
             "name": "py312-packaging",
-            "version": "26.3"
+            "version": "26.4"
           },
           {
             "licenses": [
@@ -565,7 +565,7 @@
               "BSD-3-Clause"
             ],
             "name": "snowballstemmer",
-            "version": "3.2.0"
+            "version": "3.2.1"
           },
           {
             "licenses": [
@@ -587,7 +587,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [],
@@ -1389,7 +1389,7 @@
           {
             "name": "packaging",
             "purl": "",
-            "version": "26.3"
+            "version": "26.4"
           }
         ],
         "ruby": [],
@@ -1412,7 +1412,7 @@
     "pkg-latest-aarch64": {
       "app_version": "10.6.109_1",
       "arch": "aarch64",
-      "generated": "2026-12-15T20:15:32Z",
+      "generated": "2026-12-23T13:50:08Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1673,7 +1673,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -1836,7 +1836,7 @@
               "APACHE20"
             ],
             "name": "lerc",
-            "version": "4.3.0"
+            "version": "4.3.1"
           },
           {
             "licenses": [
@@ -1993,7 +1993,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2_1"
+            "version": "1.5"
           },
           {
             "licenses": [
@@ -2079,7 +2079,7 @@
               "APACHE20"
             ],
             "name": "py312-packaging",
-            "version": "26.3"
+            "version": "26.4"
           },
           {
             "licenses": [
@@ -2114,7 +2114,7 @@
               "BSD-3-Clause"
             ],
             "name": "snowballstemmer",
-            "version": "3.2.0"
+            "version": "3.2.1"
           },
           {
             "licenses": [
@@ -2154,7 +2154,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [],
@@ -2961,7 +2961,7 @@
           {
             "name": "packaging",
             "purl": "",
-            "version": "26.3"
+            "version": "26.4"
           }
         ],
         "ruby": [],
