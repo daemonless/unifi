@@ -3,7 +3,7 @@ name: unifi
 x-daemonless:
   title: "UniFi Network"
   icon: ":material-access-point-network:"
-  category: "Utilities"
+  category: "Networking"
   description: "Ubiquiti UniFi Network Application for managing UniFi access points, switches, and gateways."
   upstream_url: "https://ui.com/"
   web_url: "https://ui.com/"
